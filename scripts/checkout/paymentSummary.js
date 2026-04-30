@@ -67,7 +67,7 @@ export function renderPaymentSummary() {
   `;
 
   document.querySelector('.js-payment-summary').innerHTML = paymentSummaryHTML;
-}
+
 
 document.querySelector('.js-place-order')
   .addEventListener('click', async () => {
@@ -89,8 +89,11 @@ document.querySelector('.js-place-order')
       console.log('Unexpected error. Try again later.')
     }
 
-    window.location.href 'orders.html';
+    window.location.href = 'orders.html';
   });
+
+}
+
 
 
     
